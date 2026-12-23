@@ -535,8 +535,7 @@ The repository's source code license should be selected according to the project
 
 ## Author
 
-**Aditya Raj**
+**DiptansuSahu**
 
 AgriWaste AI — Academic Prototype
 
-GitHub: https://github.com/ADVIN-dev/AgriWaste-AI
